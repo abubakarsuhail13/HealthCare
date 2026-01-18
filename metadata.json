@@ -1,0 +1,7 @@
+{
+  "name": "NovaCare AI Health System",
+  "description": "A futuristic, AI-driven healthcare platform for the USA, featuring real-time symptom analysis, clinic discovery via Google Maps, and personalized wellness tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
